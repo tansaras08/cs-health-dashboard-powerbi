@@ -1,0 +1,31 @@
+account_id,account_name,segment,line_of_business,region,licensed_seats,csm,contract_start,renewal_date,products_used,nps
+ACC-001,Brightshield Insurance,Mid-Market,Property & Casualty,UK,81,CSM A,2024-06-12,2027-06-14,1,3
+ACC-002,Harbourline General,SMB,Property & Casualty,US,44,CSM A,2024-05-22,2027-02-24,3,10
+ACC-003,Evergreen Life Assurance,Enterprise,Life,India,546,CSM C,2024-03-21,2027-01-24,2,7
+ACC-004,Maple Mutual,Enterprise,Property & Casualty,India,647,CSM A,2024-04-21,2026-09-30,1,3
+ACC-005,Coastal Shield P&C,Mid-Market,Property & Casualty,US,140,CSM C,2025-08-06,2027-02-19,1,5
+ACC-006,Northstar Health Cover,Mid-Market,Health,UK,174,CSM B,2024-05-31,2027-04-05,2,7
+ACC-007,Keystone Underwriters,Enterprise,Property & Casualty,US,567,CSM C,2024-09-28,2027-01-04,2,9
+ACC-008,Greenfield Life,Mid-Market,Life,US,165,CSM B,2024-08-28,2027-06-10,3,8
+ACC-009,Riverside Auto Insurance,Enterprise,Property & Casualty,UK,456,CSM C,2024-03-06,2027-04-14,3,8
+ACC-010,Golden Gate Assurance,Mid-Market,Property & Casualty,US,169,CSM B,2024-03-11,2027-06-02,3,8
+ACC-011,Summit Risk Partners (MGA),SMB,Broker / MGA,US,21,CSM B,2025-01-05,2027-06-27,3,8
+ACC-012,Pioneer Home Insurance,Mid-Market,Property & Casualty,US,139,CSM A,2024-07-16,2026-11-30,1,3
+ACC-013,Bluewave Brokers,SMB,Broker / MGA,UK,55,CSM C,2026-07-04,2027-05-08,1,8
+ACC-014,Crescent Life & Pensions,Mid-Market,Life,India,249,CSM B,2025-07-17,2027-01-15,2,6
+ACC-015,Ironbridge Specialty,Mid-Market,Property & Casualty,UK,161,CSM A,2025-01-25,2027-04-22,3,8
+ACC-016,Metro Mutual General,Enterprise,Property & Casualty,US,683,CSM C,2026-08-14,2027-05-22,1,9
+ACC-017,Silver Oak Health,SMB,Health,India,20,CSM B,2024-11-30,2027-06-14,2,9
+ACC-018,Anchor Marine Insurance,Enterprise,Property & Casualty,US,850,CSM B,2025-04-09,2027-03-22,3,10
+ACC-019,Lighthouse Life,Enterprise,Life,India,448,CSM A,2025-07-07,2027-03-26,3,8
+ACC-020,Palm Grove Assurance,Enterprise,Property & Casualty,UK,864,CSM B,2024-08-08,2027-04-15,2,8
+ACC-021,Copperfield Commercial,SMB,Property & Casualty,US,32,CSM A,2024-10-06,2027-06-25,3,8
+ACC-022,Willow Health Plans,SMB,Health,UK,47,CSM B,2026-06-13,2027-06-02,1,9
+ACC-023,Zenith Auto Cover,Mid-Market,Property & Casualty,US,192,CSM B,2025-03-28,2027-06-10,3,8
+ACC-024,Orchid Life Insurance,Mid-Market,Life,UK,93,CSM C,2024-12-08,2027-01-11,2,4
+ACC-025,Saffron General,SMB,Property & Casualty,US,27,CSM C,2025-08-07,2027-04-15,2,9
+ACC-026,Granite Re Partners,Mid-Market,Property & Casualty,India,81,CSM A,2024-01-20,2027-03-07,3,7
+ACC-027,Pebble Creek Mutual,SMB,Property & Casualty,US,36,CSM A,2024-12-26,2027-05-11,1,6
+ACC-028,Citadel Specialty (MGA),Mid-Market,Broker / MGA,India,178,CSM B,2024-02-03,2027-05-05,2,8
+ACC-029,Highland Assurance,SMB,Property & Casualty,UK,45,CSM A,2025-02-23,2027-05-03,2,8
+ACC-030,Lotus Health Cover,Enterprise,Health,US,361,CSM A,2025-03-01,2027-04-15,1,5
