@@ -48,6 +48,14 @@ The tables are in the [data](data) folder as CSV files.
 
 ![Renewal risk](images/03_renewal_risk.png)
 
+**Data model.** The four tables linked on Account ID.
+
+![Data model](images/04_data_model.png)
+
+**DAX measure.** Net Revenue Retention (NRR), calculated as the retained base plus expansion, minus contraction and churn, divided by the retained base.
+
+![NRR DAX measure](images/05_dax_measure_nrr.png)
+
 ## Key findings
 
 | Finding | What it means for the CS team |
@@ -68,4 +76,4 @@ The tables are in the [data](data) folder as CSV files.
 |---|---|
 | [dashboard](dashboard) | The Power BI file (`cs_health_dashboard.pbix`). Open it in Power BI Desktop (free) to explore the report |
 | [data](data) | The four sample data tables (CSV) |
-| [images](images) | Screenshots of the three dashboard pages |
+| [images](images) | Screenshots of the three dashboard pages, the data model and a DAX measure |
